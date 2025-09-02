@@ -1,0 +1,52 @@
+# RustDesk Clone Server Configuration
+
+server_id = "main-server"
+name = "RustDesk Clone Server"
+host = "0.0.0.0"
+port = 21116
+websocket_port = 21117
+relay_port = 21118
+database_url = "postgres://rustdesk:password@localhost/rustdesk"
+jwt_secret = "change-this-to-a-secure-random-string"
+max_connections = 1000
+enable_2fa = true
+enable_relay = true
+
+[centralized_settings]
+default_permissions = ["view", "control"]
+allow_anonymous = false
+require_approval = false
+session_timeout = 30  # minutes
+max_file_size = 104857600  # 100MB in bytes
+allowed_file_types = []  # Empty means all types allowed
+
+[centralized_settings.video_quality]
+default_fps = 30
+default_quality = 80
+max_resolution = [1920, 1080]
+enable_hardware_encoding = true
+
+[centralized_settings.security_settings]
+enable_encryption = true
+min_password_length = 8
+require_special_chars = true
+password_expiry_days = 0  # 0 means no expiry
+max_login_attempts = 5
+lockout_duration = 15  # minutes
+
+# Relay servers configuration
+[[relay_servers]]
+id = "relay-1"
+host = "relay1.example.com"
+port = 21118
+region = "us-east"
+capacity = 100
+priority = 1
+
+[[relay_servers]]
+id = "relay-2"
+host = "relay2.example.com"
+port = 21118
+region = "eu-west"
+capacity = 100
+priority = 2

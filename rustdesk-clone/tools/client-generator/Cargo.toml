@@ -1,0 +1,17 @@
+[package]
+name = "client-generator"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+toml = "0.8"
+clap = { version = "4.5", features = ["derive"] }
+zip = "2.2"
+tempfile = "3.14"
+include_dir = "0.7"
+handlebars = "6.3"
