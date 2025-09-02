@@ -1,0 +1,9 @@
+[workspace]
+members = [
+  "common",
+  "gateway",
+  "relay",
+  "client_cli",
+  "client_generator"
+]
+resolver = "2"
