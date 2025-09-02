@@ -1,0 +1,51 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env.local
+*.env.production
+
+# Config
+config.toml
+!config.example.toml
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Node.js (for web console)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+*.lcov
+
+# Misc
+.cache/
+tmp/
+temp/

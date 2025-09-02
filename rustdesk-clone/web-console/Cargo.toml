@@ -1,0 +1,10 @@
+[package]
+name = "rustdesk-web-console"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+# This is a placeholder for the web console
+# The actual web console will be built with a frontend framework
